@@ -4,6 +4,13 @@
 - [NotroDan](https://www.youtube.com/@NotroDan) used Adrenaline when trying to play on [a Raspberry Pi](https://www.youtube.com/watch?v=IIup1kf3oEA)
 - [Prism Launcher's website](https://prismlauncher.org/) features Adrenaline on the home page and Linux download page
 
+## Forks/Modpacks using Adrenaline
+
+*Want your modpack removed from this list? Send me a message in the Discord server, or open up on issue on this repository.*
+
+- [Noradrenaline](https://modrinth.com/modpack/noradrenaline) by [exincore](https://modrinth.com/user/exincore)
+- [Bismuth](https://modrinth.com/modpack/bismuth) by [DKXLY](https://modrinth.com/user/DKXLY)
+
 ## Cool people
 
 - [HyperSoop](https://github.com/HyperSoop) created [Simply Optimized](https://modrinth.com/modpack/sop), which a few parts of this pack derive from.
