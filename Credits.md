@@ -10,6 +10,7 @@
 
 - [Noradrenaline](https://modrinth.com/modpack/noradrenaline) by [exincore](https://modrinth.com/user/exincore)
 - [Bismuth](https://modrinth.com/modpack/bismuth) by [DKXLY](https://modrinth.com/user/DKXLY)
+- [DogCraft](https://modrinth.com/modpack/dogcraft-official) by [TheGamerCanine](https://modrinth.com/user/TheGamerCanine)
 
 ## Cool people
 
