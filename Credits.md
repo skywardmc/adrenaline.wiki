@@ -11,6 +11,7 @@
 - [DogCraft](https://modrinth.com/modpack/dogcraft-official) by [TheGamerCanine](https://modrinth.com/user/TheGamerCanine)
 - [Noradrenaline](https://modrinth.com/modpack/noradrenaline) by [exincore](https://modrinth.com/user/exincore)
 - [Bismuth](https://modrinth.com/modpack/bismuth) by [DKXLY](https://modrinth.com/user/DKXLY)
+- [BoneClientLite](https://modrinth.com/modpack/boneclientlite) by [BonesMgee](https://modrinth.com/user/BonesMgee)
 
 ## Cool people
 
