@@ -24,6 +24,7 @@
     - [Having other issues](Troubleshooting#having-other-issues)
 - [Credits](Credits)
     - [Endorsed/Featured](Credits#endorsedfeatured)
+    - [Forks/Modpacks](Credits#forksmodpacks)
     - [Cool people](Credits#cool-people)
     - [Mod creators](Credits#mod-creators)
 
