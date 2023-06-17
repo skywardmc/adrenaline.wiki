@@ -4,7 +4,7 @@
 - [NotroDan](https://www.youtube.com/@NotroDan) used Adrenaline when trying to play on [a Raspberry Pi](https://www.youtube.com/watch?v=IIup1kf3oEA)
 - [Prism Launcher's website](https://prismlauncher.org/) features Adrenaline on the home page and Linux download page
 
-## Forks/Modpacks using Adrenaline
+## Forks/Modpacks
 
 *Want your modpack removed from this list? Send me a message in the Discord server, or open up on issue on this repository.*
 
