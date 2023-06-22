@@ -35,6 +35,8 @@ Set particles to "minimal"/"decreased" on low-end systems, and "all" on other sy
 
 ## Adjust C2ME configuration
 
+**This is only necessary if you followed [Adding C2ME](Post-install#adding-c2me)**
+
 There is only one setting that you may want to change:
 
 ```toml
