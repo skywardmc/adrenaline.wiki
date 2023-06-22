@@ -1,5 +1,11 @@
 This page contains a few things you can do after installing Adrenaline to get better performance, better stability, etc. Some mods are already configured well enough to get improvements, so this guide will not include information about those. Depending on your system, you may or may not see an improvement, however on low-end systems you should notice an improvement.
 
+## Adding C2ME
+
+As of 1.14.4, C2ME is no longer shipped with Adrenaline by default. It's a mod designed to improve chunk performance using multi-threading. While on some systems this can increase chunk generation speeds and possibly framerates, the mod itself is an alpha and can be unstable at times - possibly, in rare cases, causing world corruption. If you don't care about the mod being experimental, you can install it manually after installing this modpack. The mod is already pre-configured by Adrenaline.
+
+Download link for those who don't use third-party launchers: https://modrinth.com/mod/c2me-fabric
+
 ## Adding your own mods
 
 I recommend adding a few mods for extra features, but this part is optional as some people may just want to have plain vanilla w/ optimization.
