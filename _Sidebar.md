@@ -10,6 +10,7 @@
         - [Normal](Installation#normal)
         - [Auto-Updating](Installation#auto-updating)
 - [Post install](Post-install)
+    - [Adding C2ME](Post-install#adding-c2me)
     - [Adding your own mods](Post-install#adding-your-own-mods)
         - [VR support](Post-install#vr-support)
     - [Change your Minecraft settings](Post-install#change-your-minecraft-settings)
