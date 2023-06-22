@@ -2,7 +2,7 @@ Experiencing issues with other added mods? Here are a few things I advise you to
 
 ## Experiencing UI issues
 
-If you are experiencing glitchy UI, try disabling ImmediatelyFast or Exordium. These mods both contain optimizations related to UI elements. For example, Exordium lowers UI framerate to prioritize the actual rendering of the game, which can help quite a lot, however this may cause issues with mods such as Xaero's Minimap.
+If you are experiencing glitchy UI, try disabling ImmediatelyFast.
 
 ## Experiencing low FPS
 
