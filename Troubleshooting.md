@@ -6,11 +6,7 @@ If you are experiencing glitchy UI, try disabling ImmediatelyFast.
 
 ## Experiencing low FPS
 
-If you are experiencing too low FPS while you think you should be getting more, try following [post-install](post-install) and see if any of that helps. If it doesn't, join my [Discord](https://discord.gg/36Tv44cYte) and open a thread there 
-
-## World takes too long to save
-
-This is likely because of this [C2ME issue](https://github.com/RelativityMC/C2ME-fabric/issues/187). I have not found a fix to this, and you may have to wait a while sometimes to save worlds. If this does happen, all I can really say is to disable C2ME (although that might be bad as well because C2ME offers some great improvements.)
+If you are experiencing too low FPS while you think you should be getting more, try following [post-install](post-install) and see if any of that helps. If it doesn't, join my [Discord](https://discord.gg/36Tv44cYte) and open a thread there
 
 ## Spawn chunks not always loaded
 
