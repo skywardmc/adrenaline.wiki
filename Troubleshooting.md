@@ -2,7 +2,7 @@ Experiencing issues with other added mods? Here are a few things I advise you to
 
 ## Mods breaking
 
-In Adrenaline 1.15.0 and Additive 1.18.0, [ModernFix](https://modrinth.com/mod/modernfix) was added. The [Dynamic Resources](https://github.com/embeddedt/ModernFix/wiki/Dynamic-Resources-FAQ) patch is enabled by default that can reduce load times and improve memory usage, however it can possibly break some content mods. If you experience this issue, simply remove the `mixin.perf.dynamic_resources` override in the `modernfix-mixins.properties` config file.
+In Adrenaline 1.15.0 and Additive 1.18.0, [ModernFix](https://modrinth.com/mod/modernfix) was added. The [Dynamic Resources](https://github.com/embeddedt/ModernFix/wiki/Dynamic-Resources-FAQ) patch is enabled by default that can reduce load times and improve memory usage, however it can possibly break some content mods. If you experience this issue, simply remove the `mixin.perf.dynamic_resources` override in the `modernfix-mixins.properties` config file
 
 ## Experiencing UI issues
 
