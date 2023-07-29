@@ -16,7 +16,6 @@
 - [Troubleshooting](Troubleshooting)
     - [Experiencing UI issues](Troubleshooting#experiencing-ui-issues)
     - [Experiencing low FPS](Troubleshooting#experiencing-low-fps)
-    - [Spawn chunks not always loaded](Troubleshooting#spawn-chunks-not-always-loaded)
     - [Having other issues](Troubleshooting#having-other-issues)
 - [Credits](Credits)
     - [Endorsed/Featured](Credits#endorsedfeatured)
