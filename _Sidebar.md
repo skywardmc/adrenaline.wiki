@@ -14,6 +14,7 @@
     - [Setting your allocated memory](Post-install#setting-your-allocated-memory)
     - [Optimized Java runtime and JVM flags (advanced)](Post-install#optimized-java-runtime-and-jvm-flags-advanced)
 - [Troubleshooting](Troubleshooting)
+    - [Mods breaking](Troubleshooting#mods-breaking)
     - [Experiencing UI issues](Troubleshooting#experiencing-ui-issues)
     - [Experiencing low FPS](Troubleshooting#experiencing-low-fps)
     - [Having other issues](Troubleshooting#having-other-issues)
