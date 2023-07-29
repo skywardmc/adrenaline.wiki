@@ -4,9 +4,9 @@ Experiencing issues with other added mods? Here are a few things I advise you to
 
 In Adrenaline 1.15.0 and Additive 1.18.0, [ModernFix](https://modrinth.com/mod/modernfix) was added. The [Dynamic Resources](https://github.com/embeddedt/ModernFix/wiki/Dynamic-Resources-FAQ) patch is enabled by default that can reduce load times and improve memory usage, however it can possibly break some content mods. If you experience this issue, simply remove the `mixin.perf.dynamic_resources` override in the `modernfix-mixins.properties` config file
 
-## Experiencing UI issues
+## Experiencing GUI issues
 
-If you are experiencing issues with UI, try disabling ImmediatelyFast
+If you are experiencing issues with GUI, try disabling ImmediatelyFast. ImmediatelyFast optimizes various parts of the immediate mode rendering code, including UI.
 
 ## Experiencing low FPS
 
