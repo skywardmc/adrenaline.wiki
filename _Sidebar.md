@@ -16,6 +16,7 @@
     - [Optimized Java runtime and JVM flags (advanced)](Post-install#optimized-java-runtime-and-jvm-flags-advanced)
 - [Troubleshooting](Troubleshooting)
     - [Mods breaking](Troubleshooting#mods-breaking)
+    - [Block updates take a while](Troubleshooting#block-updates-take-a-while)
     - [Experiencing UI issues](Troubleshooting#experiencing-ui-issues)
     - [Experiencing low FPS](Troubleshooting#experiencing-low-fps)
     - [Having other issues](Troubleshooting#having-other-issues)
