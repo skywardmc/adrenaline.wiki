@@ -21,7 +21,7 @@ You can get VR support in Minecraft by installing the [Vivecraft](https://modrin
 
 ## Change your Minecraft settings
 
-By default, Adrenaline does **not** change any of Minecraft's quality/graphics settings.
+By default, Adrenaline does **not** change any of Minecraft's quality/graphics settings, except for simulation distance.
 
 Most people will do this already. If you haven't though, you should. This all depends on your system, so choose what works well for you.
 
