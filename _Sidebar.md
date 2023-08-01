@@ -2,7 +2,7 @@
 - [Home](Home)
 - [Frequently asked questions](Frequently-asked-questions)
     - [Can this cause data corruption?](Frequently-Asked-Questions#can-this-cause-data-corruption)
-    - [Performance compared to other modpacks?](Frequently-asked-questions#performance-compared-to-other-modpacks)
+    - [Comparisons to other modpacks?](Frequently-asked-questions#comparisons-to-other-modpacks)
     - [How can I provide feedback?](Frequently-Asked-Questions#how-can-i-provide-feedback)
     - [Can I make a modpack with this?](Frequently-Asked-Questions#can-i-make-a-modpack-with-this)
 - [Installation](Installation)
