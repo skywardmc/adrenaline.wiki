@@ -9,9 +9,19 @@
 *Want your modpack removed from this list? Send me a message in the Discord server, or open up on issue on this repository.*
 
 - [DogCraft](https://modrinth.com/modpack/dogcraft-official) by [TheGamerCanine](https://modrinth.com/user/TheGamerCanine)
+- [Stealers Pack](https://modrinth.com/modpack/stealers-pack) by [MrWomanStealer](https://modrinth.com/user/mrwomanstealer)
+- [Vanilla Injection](https://modrinth.com/modpack/vain) by [WaffleIBOT](https://modrinth.com/user/WaffleIBOT)
 - [Noradrenaline](https://modrinth.com/modpack/noradrenaline) by [exincore](https://modrinth.com/user/exincore)
 - [Bismuth](https://modrinth.com/modpack/bismuth) by [DKXLY](https://modrinth.com/user/DKXLY)
 - [BoneClientLite](https://modrinth.com/modpack/boneclientlite) by [BonesMgee](https://modrinth.com/user/BonesMgee)
+
+*based on Additive, and by extension, Adrenaline...*
+
+- [Multiplicative](https://modrinth.com/modpack/multiplicative) by [Menacin](https://modrinth.com/user/Menacin)
+- [Thread](https://modrinth.com/modpack/thread) by [sewingmachine](https://modrinth.com/user/sewingmachine)
+- [BasicCraft](https://modrinth.com/modpack/basiccraft) by [MisileLab](https://modrinth.com/user/MisileLab)
+- [Gud](https://modrinth.com/modpack/gud) by [Leif](https://modrinth.com/user/Leif)
+- [LateCraft](https://modrinth.com/modpack/latecraft) by [Pi-Rover](https://modrinth.com/user/Pi-Rover)
 
 ## Cool people
 
