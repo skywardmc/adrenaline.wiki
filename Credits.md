@@ -20,6 +20,7 @@
 - [Multiplicative](https://modrinth.com/modpack/multiplicative) by [Menacin](https://modrinth.com/user/Menacin)
 - [Thread](https://modrinth.com/modpack/thread) by [sewingmachine](https://modrinth.com/user/sewingmachine)
 - [BasicCraft](https://modrinth.com/modpack/basiccraft) by [MisileLab](https://modrinth.com/user/MisileLab)
+- [Quilt Client Enhancements](https://modrinth.com/modpack/quilt-client-enhancements) by [badooga](https://modrinth.com/user/badooga) (not a fork, but designed to be merged with Additive)
 - [Gud](https://modrinth.com/modpack/gud) by [Leif](https://modrinth.com/user/Leif)
 - [LateCraft](https://modrinth.com/modpack/latecraft) by [Pi-Rover](https://modrinth.com/user/Pi-Rover)
 
