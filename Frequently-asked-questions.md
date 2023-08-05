@@ -12,6 +12,7 @@ Simply Optimized and Adrenaline are fairly similar modpacks, however they do hav
 - **Simply Optimized gets updated more often**, usually every few days, whereas Adrenaline gets updated bi-weekly (or weekly if there are many changes.)
 - **Simply Optimized contains No Chat Reports, despite it's goal being a performance modpack**. Some people may like this mod, however some may not.
 - **Simply Optimized makes a few changes to the audio settings, FOV, GUI scale, etc.** Adrenaline uses all of the default settings from Minecraft except for the simulation distance.
+- **Simply Optimized does not include YOSBR**. This means that your changes to modpack settings get overridden every time you update. 
 
 Neither modpack is perfect and both have their pros and cons. You should use the one that is best for your use-case. If you prefer SO having more experimental optimizations and are okay with No Chat Reports, go for it! If you prefer Adrenaline being a little more stable and having nearly the same amount of performance, go for that instead.
 
