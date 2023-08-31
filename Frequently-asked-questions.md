@@ -14,7 +14,7 @@ Simply Optimized and Adrenaline are fairly similar modpacks, however they do hav
 - **Simply Optimized makes a few changes to the audio settings, FOV, GUI scale, etc.** Adrenaline uses all of the default settings from Minecraft except for the simulation distance.
 - **Simply Optimized does not include YOSBR**. This means that your changes to modpack settings get overridden every time you update. 
 
-Neither modpack is perfect and both have their pros and cons. You should use the one that is best for your use-case. If you prefer SO having more experimental optimizations and are okay with No Chat Reports, go for it! If you prefer Adrenaline being a little more stable and having nearly the same amount of performance, go for that instead.
+Neither modpack is perfect and both have their pros and cons. You should use the one that is best for your use-case. If you prefer SO having more experimental optimizations, want faster updates, and are okay with No Chat Reports, go for it! If you prefer Adrenaline being a little more stable and having nearly the same amount of performance, while also supporting both Quilt and Fabric, consider checking us out instead.
 
 ## How can I provide feedback?
 If you want to talk about the pack or have any questions, please use the [Discord server](https://discord.gg/36Tv44cYte)! However, if you are asking for a feature to be added or giving a bug report, use the [issue tracker](https://github.com/intergrav/Adrenaline/issues) instead. Thanks!
