@@ -2,7 +2,7 @@ This page contains a few things you can do after installing Adrenaline to get be
 
 ## Adding C2ME
 
-As of 1.14.4, C2ME is no longer shipped with Adrenaline by default. It's a mod designed to improve chunk performance using multi-threading. While on some systems this can increase chunk generation speeds and possibly framerates, the mod itself is an alpha and can be unstable at times - possibly, in rare cases, causing world corruption. If you don't care about the mod being experimental, you can install it manually after installing this modpack. The mod is already pre-configured by Adrenaline.
+As of 1.14.4, C2ME is no longer shipped with Adrenaline by default. It's a mod designed to improve chunk performance using multi-threading. While on some systems this can increase chunk generation speeds and possibly framerates, the mod itself is an alpha and can be unstable at times - possibly, in rare cases, causing world corruption. If you don't care about the mod being experimental, you can install it manually after installing this modpack. The mod is already pre-configured by Adrenaline. Keep in mind that C2ME can possibly increase resource usage.
 
 Download link for those who don't use third-party launchers: https://modrinth.com/mod/c2me-fabric
 
