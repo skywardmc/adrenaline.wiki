@@ -42,7 +42,6 @@ Set particles to "minimal"/"decreased" on low-end systems, and "all" on other sy
 There is only one setting that you may want to change:
 
 ```toml
-# (Default: 1) Configures the parallelism of global executor.
 globalExecutorParallelism = "1"
 ```
 
