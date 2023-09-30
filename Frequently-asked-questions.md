@@ -21,3 +21,5 @@ If you want to talk about the pack or have any questions, please use the [Discor
 
 ## Can I make a modpack with this?
 Yes, *you can*! Feel free to use this in any way you want! If you are making something public with this like a modpack, all I ask for is credit somewhere. You don't **have** to give credit - after all it's just a Minecraft modpack, but I spend lots of time maintaining this and it would help a ton. If you do want to give credit, just put the Modrinth page in there. Also, I would prefer you not to include this project's name in the fork (for example, something like "Adrenaline Plus") as it could confuse users and can make it seem like I endorse it.
+
+If you do make a fork, feel free to let me know and I can add it to the [Credits](Credits) page 😎
