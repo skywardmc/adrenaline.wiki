@@ -17,7 +17,7 @@ Here are a few ones I usually add:
 
 ### VR support
 
-You can get VR support in Minecraft by installing the [Vivecraft](https://modrinth.com/mod/vivecraft) mod. You will probably need SteamVR (and obviously a VR headset) for this. Not sure how it works on Oculus headsets because I don't own one, but I'm sure it works somewhat similar.
+You can get VR support in Minecraft by installing the [Vivecraft](https://modrinth.com/mod/vivecraft) mod. You will probably need SteamVR (and obviously a VR headset) for this. On Oculus headsets you’ll also need the Oculus application.
 
 ## Change your Minecraft settings
 
