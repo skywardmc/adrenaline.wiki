@@ -28,9 +28,29 @@ Methane completely removes the lighting engine from the client. This results in 
 
 ### Setting your allocated memory
 
-Before setting your memory used by Minecraft, you should first check your system's memory. To see this on Windows, open up Task Manager, go to the performance tab, and under "memory" you should see the amount you have installed on your system.
+Before setting your memory used by Minecraft, you should first check your system's memory.
+
+<details>
+
+<summary>How to check on Windows, Linux, and Mac</summary>
+
+---
+
+**If you're on a Windows system**, open up Task Manager, go to the performance tab, and under "memory" you should see the amount you have installed on your system.
 
 ![I have 32 GB of memory installed on mine, however most people will have 8-16 GB installed.](https://user-images.githubusercontent.com/42325132/215305534-e4636441-ecb5-4f1f-9135-3ada4050fe06.png)
+
+**If you're on a Linux system**, you can see how much memory you have installed by running this command. You'll see it in column "Total" and row "Mem".
+
+```bash
+free -g -h -t
+```
+
+**If you're on a Mac**, click the Apple menu and click "About This Mac". You'll see your installed RAM next to "Memory".
+
+---
+
+</details>
 
 Allocating more memory to Minecraft may increase performance greatly, but setting it too high can cause issues as well. If you have a low amount of memory installed, please make sure to keep enough memory for your system. As a general recommendation, **2-4 GB (2048-4096 MB)** is usually all you should use for bare Adrenaline/Vanilla. Playing with many mods? I'd suggest **3-6 GB (3074-6144 MB)**, however you may set this lower if needed. Do what works for you. *Never set your allocated memory to the same amount as your installed memory.*
 
