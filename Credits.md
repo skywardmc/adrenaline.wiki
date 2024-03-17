@@ -25,6 +25,7 @@
 - [Quilt Client Enhancements](https://modrinth.com/modpack/quilt-client-enhancements) by [badooga](https://modrinth.com/user/badooga) (not a fork, but designed to be merged with Additive)
 - [Gud](https://modrinth.com/modpack/gud) by [Leif](https://modrinth.com/user/Leif)
 - [LateCraft](https://modrinth.com/modpack/latecraft) by [Pi-Rover](https://modrinth.com/user/Pi-Rover)
+- [The Fresh Experience](https://modrinth.com/modpack/the-fresh-experience) by [cohyunoh](https://modrinth.com/user/cohyunoh)
 
 ## Cool people
 
