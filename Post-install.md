@@ -54,6 +54,8 @@ free -g -h -t
 
 Allocating more memory to Minecraft may increase performance greatly, but setting it too high can cause issues as well. If you have a low amount of memory installed, please make sure to keep enough memory for your system. As a general recommendation, **2-4 GB (2048-4096 MB)** is usually all you should use for unchanged Adrenaline, Additive, or Vanilla. Playing with many mods? I'd suggest **3-6 GB (3074-6144 MB)**, however you may set this lower if needed. Do what works for you. *Never set your allocated memory to the same amount as your installed memory.*
 
+If you are severely limited on memory, Adrenaline can run surprisingly well even with a minimum of 768 MB because of ModernFix and FerriteCore. Maybe even lower, however I do not test with very low RAM so your mileage may vary.
+
 In Prism Launcher, you can set your memory by going to `Settings > Java > Maximum memory allocation`. You may set the minimum memory too, however I haven't noticed any improvement over using the default.
 
 ### Change your Minecraft settings
