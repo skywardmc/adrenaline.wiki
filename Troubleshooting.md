@@ -2,7 +2,7 @@ Experiencing issues with other added mods? Here are a few things I advise you to
 
 ## Mods breaking
 
-In [ModernFix](https://modrinth.com/mod/modernfix), the [Dynamic Resources](https://github.com/embeddedt/ModernFix/wiki/Dynamic-Resources-FAQ) patch is enabled by default that can reduce load times and improve memory usage, however it can possibly break some content mods. If you experience this issue, simply remove the `mixin.perf.dynamic_resources` override in the `modernfix-mixins.properties` config file
+In [ModernFix](https://modrinth.com/mod/modernfix), the [Dynamic Resources](https://github.com/embeddedt/ModernFix/wiki/Dynamic-Resources-FAQ) patch is enabled by default that can reduce load times and improve memory usage, however it can possibly break some content mods. If you experience this issue, simply remove the `mixin.perf.dynamic_resources` override in the `modernfix-mixins.properties` config file.
 
 The `mixin.perf.dynamic_entity_renderers` mixin is also enabled by default which can cause issues with mod compatibility. Try disabling that as well.
 
@@ -12,11 +12,11 @@ If changes to blocks take a long time to register, such as breaking or placing t
 
 ## Experiencing GUI issues
 
-If you are experiencing issues with GUI, try disabling ImmediatelyFast. ImmediatelyFast optimizes various parts of the immediate mode rendering code, including UI.
+If you are experiencing issues with GUI, try disabling ImmediatelyFast. ImmediatelyFast optimizes various parts of the immediate mode rendering code, which includes UI.
 
 ## Experiencing low FPS
 
-If you are experiencing lower FPS than expected, try following [post-install](post-install) and see if any of that helps. If it doesn't, join my [Discord](https://discord.gg/36Tv44cYte) and open a thread there
+If you are experiencing lower FPS than expected, try following [post-install](post-install) and see if any of that helps. If it doesn't, join my [Discord](https://discord.gg/36Tv44cYte) and open a thread there.
 
 ## Having other issues
 
