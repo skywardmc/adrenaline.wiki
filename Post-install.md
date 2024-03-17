@@ -1,53 +1,32 @@
-This page contains a few things you can do after installing Adrenaline to get better performance, better stability, etc. Some mods are already configured well enough to get improvements, so this guide will not include information about those. Depending on your system, you may or may not see an improvement, however on low-end systems you should notice an improvement.
+This page contains a few things you can do after installing Adrenaline to get better performance, better stability, etc. Some mods are already configured well enough to get improvements, so this guide will not include information about those. Depending on your system, you may or may not see an improvement, however on low-end systems you should notice an improvement. Some parts of this page were inspired by the Simply Optimized wiki.
 
-## Adding C2ME
+## Improve performance
 
-As of 1.14.4, C2ME is no longer shipped with Adrenaline by default. It's a mod designed to improve chunk performance using multi-threading. While on some systems this can increase chunk generation speeds and possibly framerates, the mod itself is an alpha and can be unstable at times - possibly, in rare cases, causing world corruption. If you don't care about the mod being experimental, you can install it manually after installing this modpack. The mod is already pre-configured by Adrenaline. Keep in mind that C2ME can possibly increase resource usage.
+There are some ways to improve your performance past installation. Some of them are experimental and should only be used if you really want to.
 
-Download link for those who don't use third-party launchers: https://modrinth.com/mod/c2me-fabric
+### Extra mods to consider
 
-## Adding your own mods
+#### [Nvidium](https://modrinth.com/mod/nvidium)
 
-I recommend adding a few mods for extra features, but this part is optional as some people may just want to have plain vanilla w/ optimization.
-Here are a few ones I usually add:
-- [Sodium Extra](https://modrinth.com/project/sodium-extra) for an FPS counter, greater particle control and other features
-- [Reese’s Sodium Options](https://modrinth.com/mod/reeses-sodium-options) or [Xander’s Sodium Options](https://modrinth.com/mod/xanders-sodium-options) for an improved Sodium menu
-- [Iris Shaders](https://modrinth.com/mod/iris) for OptiFine shader support
-- [Shared Resources](https://modrinth.com/mod/shared-resources) for shared game files across instances
+Nvidium is a replacement rendering backend for sodium that uses Nvidia-only OpenGL extensions to increase FPS by a significant amount. This mod requires an Nvidia GPU that supports mesh shaders - a feature that was introduced in the Turing microarchitecture, which means this mod will work with any GPU that is 16xx series or newer. If you are on an unsupported GPU, the mod will automatically disable itself and your gameplay will not be affected. This mod is currently in a beta state and may, in rare cases, cause Minecraft to unexpectedly terminate. [I plan on adding this mod to Adrenaline in the future once it's considered stable enough for general use.](https://github.com/skywardmc/adrenaline/issues/35)
 
-### VR support
+#### [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric)
 
-You can get VR support in Minecraft by installing the [Vivecraft](https://modrinth.com/mod/vivecraft) mod. You will probably need SteamVR (and obviously a VR headset) for this. On Oculus headsets you’ll also need the Oculus application.
+C2ME is a mod designed to improve chunk performance using multi-threading. While on some systems this can increase chunk generation speeds and possibly improve framerates, the mod itself is an alpha and can be unstable at times - possibly, in rare cases, causing world corruption. If you don't care about the mod being experimental, you can install it manually after installing this modpack. The mod is already pre-configured by Adrenaline. Keep in mind that C2ME can possibly increase resource usage.
 
-## Change your Minecraft settings
+#### [Exordium](https://modrinth.com/mod/exordium)
 
-By default, Adrenaline does **not** change any of Minecraft's quality/graphics settings, except for simulation distance.
+Exordium aims to render the GUI and screens at a lower framerate to speed up world rendering. This is not included in Adrenaline due to possible mod conflicts and because it can make performance worse on GPU-bottlenecked setups. If you're CPU-bottlenecked and don't have any mod conflicts, consider checking this mod out.
 
-Most people will do this already. If you haven't though, you should. This all depends on your system, so choose what works well for you.
+#### [Sodium Extra](https://modrinth.com/mod/sodium-extra)
 
-Start by changing your render distance. The higher this number, the further you can see. On low-end systems, this should be set to 4-8 chunks. Mid-range systems will usually work well with 8-16 chunks, and high-end systems should be fine with 12-24 chunks.
+This is an add-on to Sodium that adds some extra configuration settings for Sodium. It does not improve performance by itself, but it allows you to control various graphical effects such as particles and animations, which could improve performance at the cost of visuals. This is already included in Additive.
 
-After this, you can change your simulation distance. This is the distance in chunks that entities, blocks, fluids, etc are ticked, meaning that things like farms outside of this distance may not work properly. Unless you have areas with big farms and such, the default 5 should work well. If not, use 8-12. *This only really affects singleplayer - you won't notice anything while playing on servers.*
+#### [Methane](https://modrinth.com/mod/methane)
 
-I recommend keeping V-Sync turned off unless you notice bad screen tearing, which in that case, turn it on or use Adaptive V-Sync. To use Adaptive V-Sync, you will need to install the [Sodium Extra](https://modrinth.com/project/sodium-extra) mod. If you are using Additive, SE is already included.
+Methane completely removes the lighting engine from the client. This results in a major performance boost, however it does make the game look way worse as it removes the lighting engine :p If you don't care about visuals and just need the best performance, consider checking this out.
 
-In the quality section, set graphics quality to "fast" on low-end systems and "fancy" on mid-range to high-end systems. This will affect if leaves are transparent or not, weather particles, and other things.
-
-Set particles to "minimal"/"decreased" on low-end systems, and "all" on other systems. For greater control over particles, install Sodium Extra.
-
-## Adjust C2ME configuration
-
-**This is only necessary if you followed [Adding C2ME](Post-install#adding-c2me)**
-
-There is only one setting that you may want to change:
-
-```toml
-globalExecutorParallelism = "1"
-```
-
-If you need to increase the speed of chunk generation/loading, you could try making this higher. You may sacrifice some TPS and FPS. This is mostly done server-side, so you won't experience much of a difference while connected to a multiplayer server.
-
-## Setting your allocated memory
+### Setting your allocated memory
 
 Before setting your memory used by Minecraft, you should first check your system's memory. To see this on Windows, open up Task Manager, go to the performance tab, and under "memory" you should see the amount you have installed on your system.
 
@@ -57,11 +36,41 @@ Allocating more memory to Minecraft may increase performance greatly, but settin
 
 In Prism Launcher, you can set your memory by going to `Settings > Java > Maximum memory allocation`. You may set the minimum memory too, however I haven't noticed any improvement over using the default.
 
-## Optimized Java runtime and JVM flags (advanced)
+### Change your Minecraft settings
+
+By default, Adrenaline does **not** change any of Minecraft's quality/graphics settings, except for simulation distance which will be explained later.
+
+#### General
+
+Start by changing your render distance. The higher this number, the further you can see. If you are playing on multiplayer, servers usually have a cap for render distance. On low-end systems, this should be set to 4-8 chunks. Mid-range systems will usually work well with 8-16 chunks, and high-end systems should be fine with 12-24 chunks.
+
+After this, you can change your simulation distance. This is the distance in chunks that entities, blocks, fluids, etc are ticked, meaning that things like farms outside of this distance may not work properly. Unless you have areas with big farms and such, the default 5 should work well. If not, use 8-12. *This only affects singleplayer - you won't notice anything while playing on servers as they have their own setting for simulation distance.*
+
+I recommend keeping V-Sync turned off unless you notice screen tearing, which in that case, turn it on or use Adaptive V-Sync. To use Adaptive V-Sync, you will need to install the [Sodium Extra](https://modrinth.com/project/sodium-extra) mod. If you are using Additive, this mod is already included. Adaptive V-Sync typically has less input latency than normal V-Sync.
+
+#### Quality
+
+Set graphics quality to "fast" on low-end systems and "fancy" on mid-range to high-end systems. This will affect if leaves are transparent or not, weather particles, and other things. **Do not use Fabulous unless you absolutely need it's benefits, as it can have a noticeably negative impact on performance.**
+
+Set particles to "minimal"/"decreased" on low-end systems, and "all" on other systems. For greater control over particles, install Sodium Extra.
+
+### Optimized Java runtime and JVM flags (advanced)
 
 > **Warning**
 > This part is generally meant for advanced users! If you don't understand how to do this, then you should ignore this and stick with what you have now. I will not offer support for setting this up.
 
-For your JVM, I recommend the use of [GraalVM](https://www.graalvm.org/). It's the one I personally use and I have not had issues with it. After installing, in whatever your launcher you are using, set your Java runtime. In Prism Launcher, you can go to `(Instance?) Settings > Java > Java Runtime`.
+Tuning the JVM can be a good way to improve performance for some people, especially server-side. [Follow along with this page for some more information about this.](https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks)
 
-After this, you should set your Java flags. You can get good flags from this very detailed [repository](https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks) which also includes information about which JVM distribution you should choose, and more. These flags are a great improvement over the defaults.
+## Improve your experience
+
+### Sodium add-ons
+
+First, you can get [Sodium Extra](https://modrinth.com/mod/sodium-extra). This mod lets you configure extra graphics options and also add an FPS counter in the corner of your screen. Next, get [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options). This mod improves the experience and looks of the Sodium menu. If you are using Additive, both of these are already included by default.
+
+### Shader support
+
+To get support for shaderpacks, install the [Iris Shaders](https://modrinth.com/mod/iris) mod and then go to the Video Settings menu. If you are using Additive, this is already included by default.
+
+### Immersive VR support
+
+If you want to play immersively on VR, the [Vivecraft](https://modrinth.com/mod/vivecraft) mod exists for that. View [vivecraft.org](https://www.vivecraft.org) for more information on how the mod works and how to use it.
