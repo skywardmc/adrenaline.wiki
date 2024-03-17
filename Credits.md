@@ -1,6 +1,6 @@
 ## Endorsed/Featured
 
-- [BillyDaBongo](https://www.youtube.com/@BillyDaBongo) recommended Additive on this very awesome [video](https://www.youtube.com/watch?v=Zl7nzdbG1GI)
+- [BillyDaBongo](https://www.youtube.com/@BillyDaBongo) recommended Additive on this very awesome [video](https://www.youtube.com/watch?v=Zl7nzdbG1GI) along with other videos on their channel
 - [NotroDan](https://www.youtube.com/@NotroDan) used Adrenaline when trying to play on [a Raspberry Pi](https://www.youtube.com/watch?v=IIup1kf3oEA)
 - [Prism Launcher's website](https://prismlauncher.org/) features Adrenaline on the home page and Linux download page
 
