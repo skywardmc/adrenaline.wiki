@@ -2,9 +2,7 @@
 If you are using Adrenaline 1.14.4 or higher, this is no longer a worry. C2ME is no longer shipped with the modpack since then, and so the chance of data corruption is near zero. If you are worried about data corruption and are on an older version of Adrenaline, remove C2ME.
 
 ## Comparisons to other modpacks?
-I don't usually like to make benchmarks comparing different modpacks. A *lot* of factors have to be considered when doing so, and this can lead to misleading benchmarks if not done correctly. This is the reason I removed the performance comparison to Fabulously Optimized - I felt like that benchmark was scuffed and didn't include enough details. If you want to see which configurations are better for you, please compare them manually.
-
-However, I *can* give a general comparison between different modpacks and what features they provide. In this case, I'll compare Simply Optimized, as I get asked about that a lot. If you want to see a comparison between Additive and Fabulously Optimized, [see this page](https://github.com/intergrav/additive/wiki/Frequently-asked-questions).
+I don't usually like to make benchmarks comparing different modpacks. A *lot* of factors have to be considered when doing so, and this can lead to misleading benchmarks if not done correctly. However, I *can* give a general comparison between different modpacks and what features they provide. In this case, I'll compare Simply Optimized, as I get asked about that a lot. If you want to see a comparison between Additive and Fabulously Optimized, [see this page](https://github.com/intergrav/additive/wiki/Frequently-asked-questions).
 
 Simply Optimized and Adrenaline are fairly similar modpacks, however they do have a few differences.
 
