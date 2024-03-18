@@ -34,7 +34,7 @@ Before setting your memory used by Minecraft, you should first check your system
 
 **If you're on a Windows system**, open up Task Manager, go to the performance tab, and under "memory" you should see the amount you have installed on your system.
 
-![I have 32 GB of memory installed on mine, however most people will have 8-16 GB installed.](https://user-images.githubusercontent.com/42325132/215305534-e4636441-ecb5-4f1f-9135-3ada4050fe06.png)
+![~32 GB installed (Windows screenshot)](https://user-images.githubusercontent.com/42325132/215305534-e4636441-ecb5-4f1f-9135-3ada4050fe06.png)
 
 **If you're on a Linux system**, you can see how much memory you have installed by running this command. You'll see it in column "Total" and row "Mem".
 
@@ -42,7 +42,11 @@ Before setting your memory used by Minecraft, you should first check your system
 free -g -h -t
 ```
 
+![~32 GB installed (Linux screenshot)](https://github.com/skywardmc/adrenaline/assets/42325132/7ef74258-db24-42e3-9bb6-224af03cbbf2)
+
 **If you're on a Mac**, click the Apple menu and click "About This Mac". You'll see your installed RAM next to "Memory".
+
+![8 GB installed (MacOS screenshot](https://github.com/skywardmc/adrenaline/assets/42325132/eb8b9d1e-8db9-4c69-9b99-cead56b3aa76)
 
 ---
 
