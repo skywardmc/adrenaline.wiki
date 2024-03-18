@@ -6,10 +6,6 @@ There are some ways to improve your performance past installation. Some of them 
 
 ### Extra mods to consider
 
-#### [Nvidium](https://modrinth.com/mod/nvidium)
-
-[I plan on adding this mod to Adrenaline in the future once it's considered stable enough for general use.](https://github.com/skywardmc/adrenaline/issues/35) Nvidium is a replacement rendering backend for sodium that uses Nvidia-only OpenGL extensions to increase FPS by a significant amount. This mod requires an Nvidia GPU that supports mesh shaders - a feature that was introduced in the Turing microarchitecture, which means this mod will work with any GPU that is 16xx series or newer. If you are on an unsupported GPU, the mod will automatically disable itself and your gameplay will not be affected. This mod is currently in a beta state and may, in rare cases, cause Minecraft to unexpectedly terminate.
-
 #### [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric)
 
 C2ME is a mod designed to improve chunk performance using multi-threading. While on some systems this can increase chunk generation speeds and possibly improve framerates, the mod itself is an alpha and can be unstable at times - possibly, in rare cases, causing world corruption. If you don't care about the mod being experimental, you can install it manually after installing this modpack. The mod is already pre-configured by Adrenaline. Keep in mind that C2ME can possibly increase resource usage.
