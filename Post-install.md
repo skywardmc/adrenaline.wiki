@@ -8,7 +8,7 @@ There are some ways to improve your performance past installation. Some of them 
 
 #### [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric)
 
-C2ME is a mod designed to improve chunk performance using multi-threading. While on some systems this can increase chunk generation speeds and possibly improve framerates, the mod itself is an alpha and can be unstable at times - possibly, in rare cases, causing world corruption. If you don't care about the mod being experimental, you can install it manually after installing this modpack. The mod is already pre-configured by Adrenaline. Keep in mind that C2ME can possibly increase resource usage.
+C2ME is a mod designed to improve chunk performance using multi-threading. While on some systems this can increase chunk generation speeds and possibly improve framerates, the mod itself is an alpha and can be unstable at times - possibly, in rare cases, causing world corruption. If you don't care about the mod being experimental, you can install it manually after installing this modpack. Keep in mind that C2ME can possibly increase resource usage.
 
 #### [Exordium](https://modrinth.com/mod/exordium)
 
