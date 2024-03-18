@@ -1,5 +1,9 @@
 Experiencing issues with other added mods? Here are a few things I advise you to do before submitting an issue to the repository:
 
+## Disable Nvidium
+
+While Nvidium should be generally stable at this point, in some (very rare) cases you may possibly experience an issue. If you are experiencing issues, try disabling Nvidium and see if it fixes it. If it does, open a report at the [Nvidium issue tracker](https://github.com/MCRcortex/nvidium/issues). Some mods may not be compatible with Nvidium.
+
 ## Mods breaking
 
 In [ModernFix](https://modrinth.com/mod/modernfix), the [Dynamic Resources](https://github.com/embeddedt/ModernFix/wiki/Dynamic-Resources-FAQ) patch is enabled by default that can reduce load times and improve memory usage, however it can possibly break some content mods. If you experience this issue, simply remove the `mixin.perf.dynamic_resources` override in the `modernfix-mixins.properties` config file.
