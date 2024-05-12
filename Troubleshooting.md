@@ -10,10 +10,6 @@ In [ModernFix](https://modrinth.com/mod/modernfix), the [Dynamic Resources](http
 
 The `mixin.perf.dynamic_entity_renderers` mixin is also enabled by default which can cause issues with mod compatibility. Try disabling that as well.
 
-## Block updates take a while
-
-If changes to blocks take a long time to register, such as breaking or placing them, disable "Always Defer Chunk Updates" in the performance tab in video settings. This options, when enabled, can significantly improve the framerate in some cases, however on some systems it can cause chunk updates to be very slow.
-
 ## Experiencing GUI issues
 
 If you are experiencing issues with GUI, try disabling ImmediatelyFast. ImmediatelyFast optimizes various parts of the immediate mode rendering code, which includes UI.
