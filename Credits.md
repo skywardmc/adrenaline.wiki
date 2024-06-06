@@ -17,6 +17,8 @@
 - [BoneClientLite](https://modrinth.com/modpack/boneclientlite) by [BonesMgee](https://modrinth.com/user/BonesMgee)
 - [LunarScapeMods](https://modrinth.com/modpack/lsm) by [shulkershell](https://modrinth.com/user/shulkershell)
 - [New Ardenite SMP](https://modrinth.com/modpack/new-ardenite-smp) by [ZX_or__](https://modrinth.com/user/ZX_or__)
+- [Adrenosine](https://www.modrinth.com/modpack/adenosine) by [spacevini8](https://www.modrinth.com/user/spacevini8)
+- [Epinephrine](https://www.modrinth.com/modpack/epinephrine) by [yum13241](https://www.modrinth.com/user/yum13241)
 
 *based on Additive, and by extension, Adrenaline...*
 
