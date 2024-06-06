@@ -9,6 +9,7 @@
 
 *Want your modpack removed from this list? Send me a message in the Discord server, or open up on issue on this repository.*
 
+- [Re-Console](https://www.modrinth.com/modpack/legacy-minecraft) by [ViolaFlower](https://www.modrinth.com/organization/violaflower)
 - [DogCraft](https://modrinth.com/modpack/dogcraft-official) by [TheGamerCanine](https://modrinth.com/user/TheGamerCanine)
 - [Stealers Pack](https://modrinth.com/modpack/stealers-pack) by [MrWomanStealer](https://modrinth.com/user/mrwomanstealer)
 - [Vanilla Injection](https://modrinth.com/modpack/vain) by [WaffleIBOT](https://modrinth.com/user/WaffleIBOT)
