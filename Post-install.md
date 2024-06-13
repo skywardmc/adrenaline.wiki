@@ -76,13 +76,6 @@ Set graphics quality to "fast" on low-end systems and "fancy" on mid-range to hi
 
 Set particles to "minimal"/"decreased" on low-end systems, and "all" on other systems. For greater control over particles, install Sodium Extra.
 
-### Optimized Java runtime and JVM flags (advanced)
-
-> **Warning**
-> This part is generally meant for advanced users! If you don't understand how to do this, then you should ignore this and stick with what you have now. I will not offer support for setting this up.
-
-Tuning the JVM can be a good way to improve performance for some people, especially server-side. [Follow along with this page for some more information about this.](https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks)
-
 ## Improve your experience
 
 ### Sodium add-ons
