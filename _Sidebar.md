@@ -11,7 +11,6 @@
         - [Extra mods to consider](Post-install#extra-mods-to-consider)
         - [Setting your allocated memory](Post-install#setting-your-allocated-memory)
         - [Change your Minecraft settings](Post-install#change-your-minecraft-settings)
-        - [Optimized Java runtime and JVM flags (advanced)](Post-install#optimized-java-runtime-and-jvm-flags-advanced)
     - [Improve your experience](Post-install#improve-your-experience)
         - [Sodium add-ons](Post-install#sodium-add-ons)
         - [Shader support](Post-install#shader-support)
