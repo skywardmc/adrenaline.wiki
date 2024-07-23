@@ -19,6 +19,7 @@
 - [LunarScapeMods](https://modrinth.com/modpack/lsm) by [shulkershell](https://modrinth.com/user/shulkershell)
 - [New Ardenite SMP](https://modrinth.com/modpack/new-ardenite-smp) by [ZX_or__](https://modrinth.com/user/ZX_or__)
 - [Adrenosine](https://www.modrinth.com/modpack/adenosine) by [spacevini8](https://www.modrinth.com/user/spacevini8)
+- [Caffeine](https://modrinth.com/modpack/caffeine) by [FireZollaBlue](https://modrinth.com/user/FireZollaBlue)
 
 *based on Additive, and by extension, Adrenaline...*
 
