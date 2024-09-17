@@ -7,7 +7,7 @@ Adrenaline utilizes various performance mods to improve the game's logic and ren
 | Feature | Summary | 1.21.1 | 1.20.6 | 1.20.4 | 1.20.1 |
 |---|---|---|---|---|---|
 | [Sodium](https://modrinth.com/mod/sodium) (client) | Powerful rendering engine and optimization mod which improves performance and quality greatly. | ✅ | ✅ | ✅ | ✅ |
-| [Nvidium](https://modrinth.com/mod/nvidium) (client) | Sodium addon for Nvidia GPUs that uses Nvidia-only OpenGL extensions to increase FPS significantly. | ⛔ | ✅ | ⛔ | ⛔ |
+| [Nvidium](https://modrinth.com/mod/nvidium) (client) | Sodium addon for Nvidia GPUs that uses Nvidia-only OpenGL extensions to increase FPS significantly. Disables itself on non-Nvidia GPUs or when using shaders. | ⛔ | ✅ | ⛔ | ⛔ |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) (client) | Improves the immediate mode rendering performance, such as entities, block entities, text rendering, and more. | ✅ | ✅ | ✅ | ✅ |
 | [CLL](https://modrinth.com/mod/cull-less-leaves)/[SLC](https://modrinth.com/mod/sodiumleafculling) (client) | Culls leaves through various methods to improve performance significantly. | ✅ | ✅ | ✅ | ✅ |
 | [Entity Culling](https://modrinth.com/mod/entityculling) (client) | Uses async path-tracing to skip rendering blocks/entities that are not visible. | ✅ | ✅ | ✅ | ✅ |
