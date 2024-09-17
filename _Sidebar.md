@@ -5,6 +5,7 @@
     - [Comparisons to other modpacks?](Frequently-asked-questions#comparisons-to-other-modpacks)
     - [How can I provide feedback?](Frequently-Asked-Questions#how-can-i-provide-feedback)
     - [Can I make a modpack with this?](Frequently-Asked-Questions#can-i-make-a-modpack-with-this)
+- [Performance features](Performance-features)
 - [Installation](Installation)
 - [Post install](Post-install)
     - [Improve performance](Post-install#improve-performance)
