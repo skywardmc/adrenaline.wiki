@@ -76,6 +76,10 @@ Set graphics quality to "fast" on low-end systems and "fancy" on mid-range to hi
 
 Set particles to "minimal"/"decreased" on low-end systems, and "all" on other systems. For greater control over particles, install Sodium Extra.
 
+### MacOS half resolution
+
+If you're on a Mac, it is heavily recommended to install Sodium Extra and enable the "half resolution" option under the "Extra" tab. You will have to restart the game after enabling this. Macs typically have high native resolutions, so making Minecraft's resolution half won't affect quality noticeably while resulting in a large boost in performance. If you're using Additive, Sodium Extra is already installed.
+
 ## Improve your experience
 
 ### Sodium add-ons
