@@ -80,6 +80,8 @@ Set particles to "minimal"/"decreased" on low-end systems, and "all" on other sy
 
 If you're on a Mac, it is heavily recommended to install Sodium Extra and enable the "half resolution" option under the "Extra" tab. You will have to restart the game after enabling this. Macs typically have high native resolutions, so running Minecraft at half resolution won't affect quality noticeably while resulting in a large boost in performance and battery life. If you're using Additive, Sodium Extra is already installed.
 
+*With Complementary Shaders on an M2 Macbook Air, I went from ~40 FPS to ~160 FPS after enabling this!*
+
 ## Improve your experience
 
 ### Sodium add-ons
