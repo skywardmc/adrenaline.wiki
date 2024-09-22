@@ -6,18 +6,18 @@ I don't usually like to make benchmarks comparing different modpacks. A *lot* of
 
 Simply Optimized and Adrenaline are fairly similar modpacks, however they do have a few differences.
 
-- **Simply Optimized uses more experimental mods and patches that may be unstable and possibly incompatible with other content mods**. Most notably being [Concurrent Chunk Management Engine](https://modrinth.com/project/c2me-fabric), [Krypton](https://modrinth.com/project/krypton), and some experimental patches from ModernFix. This means that SO is slightly faster than Adrenaline, at the cost of being possibly unstable.
+- **Simply Optimized uses more experimental mods and patches that may be unstable and possibly incompatible with other content mods**. Most notably being [Concurrent Chunk Management Engine](https://modrinth.com/project/c2me-fabric) and some experimental patches from ModernFix. This means that SO is slightly faster than Adrenaline, at the cost of being possibly unstable.
 - **Simply Optimized gets updated more often**, usually every few days, whereas Adrenaline gets updated bi-weekly (or weekly if there are many changes.)
-- **Simply Optimized contains No Chat Reports, despite it's goal being a performance modpack**. Some people may like this mod, however some may not. I do not want to try attempting to stop what Mojang obviously wants to enforce. It only takes a few seconds to manually add the mod.
+- **Simply Optimized contains No Chat Reports, despite its goal of being a performance modpack**. Adrenaline does not as NCR is not in-scope.
 - **Simply Optimized makes a few changes to the audio settings, FOV, etc.** Adrenaline uses all of the default settings from Minecraft except for the simulation distance.
-- **Simply Optimized does not include YOSBR**. This means that your changes to modpack settings get overridden every time you update. 
+- **Simply Optimized does not include YOSBR**. This means that your changes to modpack settings get overridden every time you update.
 
-Neither modpack is perfect and both have their pros and cons. You should use the one that is best for your use-case. If you prefer SO having more experimental optimizations, want faster updates, and are okay with No Chat Reports, go for it! If you prefer Adrenaline being a little more stable and having nearly the same amount of performance, while also supporting both Quilt and Fabric, consider checking us out instead.
+Neither modpack is perfect and both have their pros and cons. You should use the one that is best for your use-case. If you prefer SO having more experimental optimizations, want faster updates, and are okay with No Chat Reports, go for it! If you prefer Adrenaline being a little more stable and having nearly the same amount of performance, consider checking us out instead. Or use a different one or make your own. I don’t really care.
 
 ## How can I provide feedback?
 If you want to talk about the pack or have any questions, please use the [Discord server](https://discord.gg/36Tv44cYte)! However, if you are asking for a feature to be added or giving a bug report, use the [issue tracker](https://github.com/intergrav/Adrenaline/issues) instead. Thanks!
 
 ## Can I make a modpack with this?
-Yes, *you can*! Feel free to use this in any way you want! All I ask for is credit somewhere. You don't **have** to give credit - after all it's just a Minecraft modpack, but I spend lots of time maintaining this and it would help a ton. If you do want to give credit, just put the Modrinth page in there. Also, I would prefer you not to include this project's name or a similar icon in the fork (for example, something like "Adrenaline Plus") as it could confuse users and can make it seem like I endorse it.
+Yes, *you can*! Feel free to use this in any way you want! All I ask for is credit somewhere. You don't **have** to give credit - after all it's just a Minecraft modpack, but I spend lots of time maintaining this and it would help a ton. If you do want to give credit, just put the Modrinth page in there. Also, I would prefer you not to include this project's name (for example, something like "Adrenaline Plus") or a similar icon (like changing colors of the current icon) in the fork as it could confuse users and can make it seem like I endorse it.
 
 If you do make a fork, feel free to let me know and I can add it to the [Credits](Credits) page 😎
