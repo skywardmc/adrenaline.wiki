@@ -19,7 +19,7 @@ Adrenaline utilizes various performance mods to improve the game's logic and ren
 | [ModernFix](https://modrinth.com/mod/modernfix) (both) | All-in-one mod that drastically reduces memory usage and improves performance. | ✅ | ✅ | ✅ | ✅ |
 | [Noisium](https://modrinth.com/mod/noisium) (both) | Optimizes worldgen performance without any compromises to parity. | ✅ | ✅ | ✅ | ✅ |
 | [ThreadTweak](https://modrinth.com/mod/threadtweak) (both) | Improve and tweak Minecraft's thread scheduling. | ✅ | ✅ | ✅ | ✅ |
-| [C2ME](https://modrinth.com/mod/c2me-fabric) (server) | Heavily improves the chunk performance of Minecraft through multi-threading (marked as server-side only because it doesn't benefit singleplayer much and may hurt performance on low-end hardware). | ✅ | ✅ | ✅ | ✅ |
+| [C2ME](https://modrinth.com/mod/c2me-fabric) (server) | Heavily improves the chunk performance of Minecraft through multi-threading (marked as server-side because it doesn't benefit singleplayer much and may hurt performance on low-end hardware). | ✅ | ✅ | ✅ | ✅ |
 | [Krypton](https://modrinth.com/mod/krypton) (server) | Heavily optimizes Minecraft's networking stack on the server. | ✅ | ✅ | ✅ | ✅ |
 | [ServerCore](https://modrinth.com/mod/servercore) (server) | Several patches and optimizations to improve performance and reduce lagspikes on the server. | ✅ | ✅ | ✅ | ✅ |
 | [Very Many Players](https://modrinth.com/mod/vmp-fabric) (server) | Improves server performance at high playercounts through various methods. | ✅ | ✅ | ✅ | ✅ |
