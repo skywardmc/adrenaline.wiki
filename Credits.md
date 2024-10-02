@@ -10,7 +10,7 @@
 
 ## Forks/Modpacks
 
-*Want your modpack removed from this list? Send me a message in the Discord server, or open up on issue on this repository.*
+*Want your modpack removed from this list? You can send me a message in the Discord server, send me an email, or open up on issue on this repository.*
 
 - [Re-Console](https://www.modrinth.com/modpack/legacy-minecraft) by [ViolaFlower](https://www.modrinth.com/organization/violaflower)
 - [DogCraft](https://modrinth.com/modpack/dogcraft-official) by [TheGamerCanine](https://modrinth.com/user/TheGamerCanine)
@@ -23,6 +23,7 @@
 - [New Ardenite SMP](https://modrinth.com/modpack/new-ardenite-smp) by [ZX_or__](https://modrinth.com/user/ZX_or__)
 - [Adrenosine](https://www.modrinth.com/modpack/adenosine) by [spacevini8](https://www.modrinth.com/user/spacevini8)
 - [Caffeine](https://modrinth.com/modpack/caffeine) by [FireZollaBlue](https://modrinth.com/user/FireZollaBlue)
+- [UnCaffeinated](https://modrinth.com/modpack/uncaffeinated) by [coolwaffle0](https://modrinth.com/user/coolwaffle0)
 
 *based on Additive, and by extension, Adrenaline...*
 
