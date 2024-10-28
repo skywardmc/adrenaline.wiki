@@ -34,6 +34,8 @@
 - [Gud](https://modrinth.com/modpack/gud) by [Leif](https://modrinth.com/user/Leif)
 - [LateCraft](https://modrinth.com/modpack/latecraft) by [Pi-Rover](https://modrinth.com/user/Pi-Rover)
 - [The Fresh Experience](https://modrinth.com/modpack/the-fresh-experience) by [cohyunoh](https://modrinth.com/user/cohyunoh)
+- [Slabcraft](https://modrinth.com/modpack/slabcraft) by [Simplicity Team](https://modrinth.com/organization/simplicity-team)
+- [Simplicity QoL](https://modrinth.com/modpack/simplicity-qol) by [ReveredOxygen](https://modrinth.com/user/ReveredOxygen)
 
 ## Cool people
 
