@@ -6,11 +6,11 @@
 - [KasaiSora](https://www.youtube.com/@KasaiSora) mentioned Additive in this [video](https://www.youtube.com/watch?v=CxyKNzG1EcA)
 - [NotroDan](https://www.youtube.com/@NotroDan) used Adrenaline when trying to play on [a Raspberry Pi](https://www.youtube.com/watch?v=IIup1kf3oEA)
 - [Prism Launcher's website](https://prismlauncher.org/) features us on the home page, Linux download page, and [OptiFine alternatives](https://prismlauncher.org/wiki/getting-started/install-of-alternatives/) wiki page
-- [Sodium's installation page](https://github.com/CaffeineMC/sodium-fabric/wiki/Installation) recommends Additive as an alternative to OptiFine
+- The developers of Sodium currently recommend Adrenaline/Additive
 
 ## Forks/Modpacks
 
-*Want your modpack removed from this list? You can send me a message in the Discord server, send me an email, or open up on issue on this repository.*
+_Want your modpack removed from this list? You can send me a message in the Discord server, send me an email, or open up on issue on this repository._
 
 - [Re-Console](https://www.modrinth.com/modpack/legacy-minecraft) by [ViolaFlower](https://www.modrinth.com/organization/violaflower)
 - [DogCraft](https://modrinth.com/modpack/dogcraft-official) by [TheGamerCanine](https://modrinth.com/user/TheGamerCanine)
@@ -20,12 +20,12 @@
 - [Bismuth](https://modrinth.com/modpack/bismuth) by [DKXLY](https://modrinth.com/user/DKXLY)
 - [BoneClientLite](https://modrinth.com/modpack/boneclientlite) by [BonesMgee](https://modrinth.com/user/BonesMgee)
 - [LunarScapeMods](https://modrinth.com/modpack/lsm) by [shulkershell](https://modrinth.com/user/shulkershell)
-- [New Ardenite SMP](https://modrinth.com/modpack/new-ardenite-smp) by [ZX_or__](https://modrinth.com/user/ZX_or__)
+- [New Ardenite SMP](https://modrinth.com/modpack/new-ardenite-smp) by [ZX_or\_\_](https://modrinth.com/user/ZX_or__)
 - [Adrenosine](https://www.modrinth.com/modpack/adenosine) by [spacevini8](https://www.modrinth.com/user/spacevini8)
 - [Caffeine](https://modrinth.com/modpack/caffeine) by [FireZollaBlue](https://modrinth.com/user/FireZollaBlue)
 - [UnCaffeinated](https://modrinth.com/modpack/uncaffeinated) by [coolwaffle0](https://modrinth.com/user/coolwaffle0)
 
-*based on Additive, and by extension, Adrenaline...*
+_based on Additive, and by extension, Adrenaline..._
 
 - [Multiplicative](https://modrinth.com/modpack/multiplicative) by [Menacin](https://modrinth.com/user/Menacin)
 - [Thread](https://modrinth.com/modpack/thread) by [sewingmachine](https://modrinth.com/user/sewingmachine)
@@ -38,13 +38,10 @@
 - [Simplicity QoL](https://modrinth.com/modpack/simplicity-qol) by [ReveredOxygen](https://modrinth.com/user/ReveredOxygen)
 - [Bedrock Reloaded](https://modrinth.com/modpack/bedrock-reloaded) by [SeriousFreezing](https://modrinth.com/user/SeriousFreezing)
 
-## Cool people
+## Other things
 
-- [HyperSoop](https://github.com/HyperSoop) created [Simply Optimized](https://modrinth.com/modpack/sop), which a few parts of this pack derive from.
 - [Gaming32](https://github.com/Gaming32) created the [Additive Installer](https://github.com/Gaming32/additive-installer), a simple and easy-to-use method to install Additive or Adrenaline.
 
 ## Mod creators
 
 Thank you to all of the creators of the mods available in the pack! You can see the mod list of a version by clicking on it's page on Modrinth, and looking at the dependencies.
-
-hey :D
