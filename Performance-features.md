@@ -14,7 +14,7 @@ Adrenaline utilizes various performance mods to improve the game's logic and ren
 >
 > For those reasons, they are not automatically installed client-side. Carefully stripping out unnecessary mods results in less compatibility issues and improved stability, which follows one of Adrenaline's goals: remaining stable.
 >
-> C2ME may be one exception if you add extra mods regarding world generation, which is explained on the [post-install](/adrenaline/post-install) page.
+> C2ME may be one exception if you add extra mods regarding world generation, which is explained on the [post-install](post-install) page.
 
 | Feature                                                                                                                                                       | Summary                                                                                                                                                                                | 1.21.11 | 1.21.10 | 1.21.1 (LTS) | 1.20.1 (LTS) |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | ------------ | ------------ |
