@@ -1,8 +1,8 @@
 ## Navigation
 - [Home](Home)
+- [Installation](Installation)
 - [Frequently asked questions](Frequently-asked-questions)
 - [Performance features](Performance-features)
-- [Installation](Installation)
 - [Post install](Post-install)
 - [Troubleshooting](Troubleshooting)
 - [Credits](Credits)
