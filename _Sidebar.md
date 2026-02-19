@@ -1,10 +1,10 @@
 ## Navigation
 - [Home](Home)
 - [Installation](Installation)
-- [Frequently asked questions](Frequently-asked-questions)
-- [Performance features](Performance-features)
 - [Post install](Post-install)
 - [Troubleshooting](Troubleshooting)
+- [Frequently asked questions](Frequently-asked-questions)
+- [Performance features](Performance-features)
 - [Credits](Credits)
 
 ## External Links
