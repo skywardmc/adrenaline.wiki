@@ -5,6 +5,7 @@
 - [Troubleshooting](Troubleshooting)
 - [Frequently asked questions](Frequently-asked-questions)
 - [Performance features](Performance-features)
+- [Config changes](Config-changes)
 - [Credits](Credits)
 
 ## External Links
