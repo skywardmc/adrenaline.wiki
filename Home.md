@@ -1,5 +1,11 @@
-Adrenaline is a simple **performance modpack** that tries to keep the game as fast as possible, while still looking great. It is meant to be a sort of "base layer" that you can build on top of to make your own modpacks and instances or just use by itself. It is designed to have the least mods possible, with the best performance possible. No quality-of-life mods, just optimization.
+Adrenaline is a lightweight, open-source modpack that significantly improves Minecraft render and logic performance through various different mods and configurations. You can install it on either your client or server - installation instructions are below.
 
-You can install it on your client or server. More general information about the pack is on the [Modrinth page](https://modrinth.com/modpack/adrenaline/). I suggest reading this wiki after reading there. This wiki serves to give installation instructions, post-install instructions, and more.
+The aim of this project is to make the game run as well as possible while being stable enough for production use. It's default installation is very minimal for flexibility, so you may want to install some of your own mods afterwards, such as Mod Menu or Sodium Extra.
 
-Please use the sidebar to navigate.
+Here is the [list of mods](https://github.com/skywardmc/adrenaline/wiki/Performance-features) used to improve performance. Some mods are only installed depending on the environment you install it in, such as a server or client. Benchmarks are not provided as it can significantly differ depending on device, so I'd suggest you try it out yourself.
+
+For more information, read through Adrenaline's [Modrinth](https://modrinth.com/project/Adrenaline) page. Once you're ready, feel free to navigate through the rest of this wiki for extra information.
+
+## Installation
+
+If you want to install Adrenaline, see the [Adrenaline/Installation](https://skywardmc.org/adrenaline/installation) page.
